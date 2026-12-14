@@ -1,0 +1,7 @@
+{
+    "firewall_enabled": false,
+    "antivirus_enabled": true,
+    "automatic_updates": false,
+    "password_min_length": 8,
+    "guest_account_enabled": true
+}
